@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run build:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(npx next build)",
+      "mcp__vercel__deploy_to_vercel",
+      "Bash(npx vercel login)",
+      "Bash(npx vercel env add:*)",
+      "Bash(npx vercel env ls:*)",
+      "Bash(npx vercel deploy:*)"
+    ]
+  }
+}
